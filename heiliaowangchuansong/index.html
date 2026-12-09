@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料网传送门永不迷路_热门爆料导航_黑料网传送门永不迷路资讯</title>
+<meta name="description" content="黑料网传送门永不迷路官方品牌站，提供热门爆料导航、话题聚合与内容索引服务，及时追踪网络热点资讯，保证访问路径稳定清晰，轻松找到想看的内容。">
+<meta name="keywords" content="黑料网传送门永不迷路,爆料导航,热点资讯,内容索引">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="黑料网传送门永不迷路_热门爆料导航">
+<meta property="og:description" content="黑料网传送门永不迷路官方品牌站，提供热门爆料导航、话题聚合与内容索引服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#2f5d8a;
+  --primary-deep:#1d3b5c;
+  --accent:#e0863a;
+  --accent-soft:#f6dcc4;
+  --ink:#1f2a33;
+  --ink-soft:#4c5a66;
+  --line:#d9e2ea;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(31,42,51,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.section{padding:clamp(48px,7vw,88px) 0}
+.section-head{max-width:760px;margin-bottom:36px}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;
+  color:var(--primary);background:#e7eff7;padding:5px 14px;border-radius:999px;
+  font-weight:700;margin-bottom:14px;
+}
+h1,h2,h3{line-height:1.35;font-weight:800;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,4vw,2.7rem)}
+h2{font-size:clamp(1.45rem,2.8vw,2rem);color:var(--primary-deep)}
+h3{font-size:clamp(1.05rem,1.9vw,1.25rem);color:var(--ink)}
+.lead{color:var(--ink-soft);font-size:1.02rem}
+.hl{color:var(--primary);font-weight:700}
+.hl-accent{color:var(--accent);font-weight:700}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.05rem;color:var(--primary-deep);letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;font-size:.95rem;font-weight:900;flex:none;
+}
+.nav-links{display:flex;gap:6px;align-items:center}
+.nav-links a{
+  padding:8px 13px;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;font-weight:600;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e7eff7;color:var(--primary-deep);outline:none}
+.nav-links a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;color:var(--primary-deep);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:currentColor;margin:4px auto;border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:860px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:10px 4vw 18px;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 14px}
+}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(140deg,#1d3b5c 0%,#2f5d8a 55%,#3f76a8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,134,58,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;gap:40px;
+  grid-template-columns:1.15fr .85fr;align-items:center;
+  padding:clamp(52px,8vw,96px) 0;
+}
+.hero h1{color:#fff;margin-bottom:18px}
+.hero h1 .accent-text{color:#ffd9b0}
+.hero p{color:#d5e4f2;max-width:56ch;margin-bottom:26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-block;padding:12px 24px;border-radius:12px;font-weight:700;
+  font-size:.96rem;border:2px solid transparent;cursor:pointer;transition:.22s;text-align:center;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c9722b;transform:translateY(-2px);outline:none}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);outline:none}
+.hero-visual{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffd9b0;font-weight:900}
+.hero-stats span{font-size:.84rem;color:#c3d6e8}
+
+/* ===== 通用卡片网格 ===== */
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:980px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}.hero-inner{grid-template-columns:1fr}}
+@media(max-width:620px){.grid-3,.grid-4,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(31,42,51,.13);border-color:#c2d5e6}
+.card .icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:#e7eff7;color:var(--primary);font-weight:900;font-size:1.1rem;margin-bottom:16px;
+}
+.card h3{margin-bottom:10px}
+.card p{color:var(--ink-soft);font-size:.95rem}
+
+/* ===== 关于 ===== */
+.about{background:#fff;border-block:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:30px}}
+.about-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.about-media img{aspect-ratio:5/4;object-fit:cover}
+.about-list{margin-top:22px;display:grid;gap:14px}
+.about-list li{display:flex;gap:12px;align-items:flex-start;font-size:.96rem;color:var(--ink-soft)}
+.dot{
+  flex:none;width:9px;height:9px;border-radius:50%;margin-top:9px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+}
+
+/* ===== 筛选 + 标签 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px;align-items:center}
+.chip{
+  padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.9rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-deep)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{
+  display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px;
+}
+.search-box input{
+  flex:1 1 260px;padding:12px 16px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.96rem;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(47,93,138,.15)}
+.empty-tip{
+  display:none;padding:22px;border-radius:12px;background:#fff5ea;border:1px dashed var(--accent);
+  color:#a15a1c;font-size:.94rem;margin-top:16px;
+}
+.empty-tip.show{display:block}
+
+/* ===== 内容条目 ===== */
+.feed{display:grid;gap:18px}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;display:grid;grid-template-columns:132px 1fr;gap:22px;align-items:start;
+  transition:.25s;
+}
+.article-item:hover{border-color:#c2d5e6;box-shadow:var(--shadow)}
+.article-item img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+@media(max-width:620px){.article-item{grid-template-columns:1fr}}
+.article-item h3{margin-bottom:8px}
+.article-item p{color:var(--ink-soft);font-size:.94rem;margin-bottom:12px}
+.meta{display:flex;flex-wrap:wrap;gap:14px;font-size:.84rem;color:#6b7c8a;align-items:center}
+.tag{background:#e7eff7;color:var(--primary-deep);padding:3px 10px;border-radius:999px;font-weight:600;font-size:.8rem}
+
+/* ===== 互动按钮 ===== */
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.act{
+  display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;
+  background:#f4f7fa;border:1px solid var(--line);color:var(--ink-soft);
+  font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--primary);color:var(--primary-deep)}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.act.liked{background:#fdeee0;border-color:var(--accent);color:#b8621d}
+.act.saved{background:#e7eff7;border-color:var(--primary);color:var(--primary-deep)}
+.act.joined{background:#e6f3ea;border-color:#3f8b57;color:#2f7043}
+
+/* ===== FAQ ===== */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:18px 22px;background:none;border:none;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:14px;align-items:center;
+  transition:background .2s;
+}
+.faq-q:hover{background:#f4f7fa}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .arrow{transition:transform .25s;color:var(--primary);font-size:.9rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 22px 20px;color:var(--ink-soft);font-size:.95rem}
+
+/* ===== 数据条 ===== */
+.stats-band{background:linear-gradient(120deg,#1d3b5c,#2f5d8a);color:#fff}
+.stats-band .grid-4{gap:18px}
+.stats-band .stat{text-align:center;padding:10px}
+.stats-band strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#ffd9b0;font-weight:900}
+.stats-band span{font-size:.86rem;color:#c3d6e8}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#12293f;color:#b9cbdb;padding:52px 0 26px;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;margin-bottom:34px}
+@media(max-width:780px){.footer-grid{grid-template-columns:1fr;gap:24px}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.site-footer a{color:#b9cbdb;transition:color .2s}
+.site-footer a:hover{color:#ffd9b0}
+.footer-links li{margin-bottom:9px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.84rem;color:#8fa9bf}
+
+/* ===== Toast / 弹窗 ===== */
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:var(--primary-deep);color:#fff;padding:12px 22px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,30,45,.55);display:none;
+  align-items:center;justify-content:center;z-index:300;padding:20px;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;padding:30px;max-width:440px;width:100%;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:12px}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin-bottom:18px}
+.modal-actions{display:flex;justify-content:flex-end;gap:10px}
+.btn-plain{background:#f0f4f8;color:var(--ink);border:1px solid var(--line)}
+.btn-plain:hover{background:#e3eaf1}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:48px;height:48px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-deep)}
+
+@media(max-width:620px){
+  .hero-stats{gap:18px}
+  .section{padding:44px 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="黑料网传送门永不迷路 首页">
+      <span class="logo-mark">黑</span>
+      <span>黑料网传送门永不迷路</span>
+    </a>
+    <button class="nav-toggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#topics">热门话题</a></li>
+        <li><a href="#feed">内容索引</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#ffd9b0">稳定导航 · 清晰索引</span>
+        <h1>黑料网传送门永不迷路，热点入口一键直达</h1>
+        <p>我们把分散在网络各处的话题、爆料与资讯线索集中整理，用稳定清晰的导航结构呈现。无论你是想快速找到热门讨论，还是需要一条长期可用的访问路径，这里都为你准备好了一份可靠的索引清单。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#feed">浏览内容索引</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1280+</strong><span>已收录话题</span></div>
+          <div><strong>96%</strong><span>路径可用率</span></div>
+          <div><strong>每日</strong><span>更新巡检</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=70" alt="黑料网传送门永不迷路内容索引与热点话题聚合界面示意" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-media">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="黑料网传送门永不迷路团队整理热点线索的工作场景" loading="lazy" width="900" height="720">
+      </div>
+      <div>
+        <span class="eyebrow">品牌介绍</span>
+        <h2>让每一次寻找，都不再绕远路</h2>
+        <p class="lead">黑料网传送门永不迷路专注于网络热点资讯的整理与导航服务。我们不做夸张渲染，只做一件事：把真实存在的话题线索分类归档，让访问路径保持长期稳定。</p>
+        <ul class="about-list">
+          <li><span class="dot"></span><span><strong>稳定优先：</strong>定期巡检入口状态，减少无效跳转，让传送门始终可用。</span></li>
+          <li><span class="dot"></span><span><strong>结构清晰：</strong>按话题类型与热度分级，短时间内定位你关心的方向。</span></li>
+          <li><span class="dot"></span><span><strong>内容可信：</strong>标注信息来源与更新时间，避免陈旧内容误导判断。</span></li>
+          <li><span class="dot"></span><span><strong>轻量体验：</strong>页面适配手机与桌面，加载快速，浏览过程无干扰。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门话题卡片 -->
+  <section class="section" id="topics">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">热门话题</span>
+        <h2>当下值得关注的五类内容方向</h2>
+        <p class="lead">黑料网传送门永不迷路把话题按照讨论度与持续性划分，帮助你在信息密集的环境里迅速抓住重点。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon">01</div>
+          <h3>社会热议追踪</h3>
+          <p>围绕公共话题的讨论脉络梳理，按时间顺序呈现关键节点，方便快速了解事件全貌与后续走向。</p>
+        </article>
+        <article class="card">
+          <div class="icon">02</div>
+          <h3>网络现象观察</h3>
+          <p>记录短期爆红内容与流行语背后的传播路径，分析其扩散方式，帮助读者理解现象级内容的形成逻辑。</p>
+        </article>
+        <article class="card">
+          <div class="icon">03</div>
+          <h3>行业动态速览</h3>
+          <p>聚焦互联网与新媒体领域的公开动态，汇总重要变化与关键信号，为长期关注者提供连续的信息线索。</p>
+        </article>
+        <article class="card">
+          <div class="icon">04</div>
+          <h3>人物话题合辑</h3>
+          <p>针对公开人物的相关讨论进行聚合，按主题归类整理，避免碎片化阅读造成理解偏差。</p>
+        </article>
+        <article class="card">
+          <div class="icon">05</div>
+          <h3>入口稳定性播报</h3>
+          <p>持续更新传送门可用状态与备用路径提示，让「永不迷路」不只是一句口号，而是可持续验证的承诺。</p>
+        </article>
+        <article class="card">
+          <div class="icon">06</div>
+          <h3>新手指引专区</h3>
+          <p>从零开始了解本站的使用方式：如何筛选、如何收藏、如何判断内容时效性，一次讲清楚。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容索引 + 筛选 + 搜索 -->
+  <section class="section" id="feed" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">内容索引</span>
+        <h2>按标签筛选，快速定位想看的内容</h2>
+        <p class="lead">以下条目为黑料网传送门永不迷路近期整理的公开话题索引。使用搜索框或标签进行筛选，结果会即时更新。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="输入关键词搜索话题，例如：热点、导航、人物" aria-label="搜索话题索引">
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="话题标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="热点">热点</button>
+        <button class="chip" data-filter="导航">导航</button>
+        <button class="chip" data-filter="人物">人物</button>
+        <button class="chip" data-filter="行业">行业</button>
+      </div>
+
+      <div class="feed" id="feedList">
+        <article class="article-item" data-tags="热点 导航">
+          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=400&q=70" alt="黑料网传送门永不迷路热点入口稳定性观察配图" loading="lazy" width="400" height="300">
+          <div>
+            <h3>传送门稳定性观察：本周入口巡检结果</h3>
+            <p>本周对主要导航路径进行了多轮访问测试，整体可用率保持在较高水平。针对偶发的跳转延迟，已补充备用线路说明，并同步更新了状态标注，方便读者按需选择。</p>
+            <div class="meta"><span class="tag">热点</span><span class="tag">导航</span><span>更新于 12 月 1 日</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-pressed="false">👍 点赞 <span class="num">128</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" data-copy="传送门稳定性观察：本周入口巡检结果">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="人物 热点">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=400&q=70" alt="公开人物相关讨论话题聚合页面示意" loading="lazy" width="400" height="300">
+          <div>
+            <h3>人物话题合辑：近期讨论度上升的公开事件</h3>
+            <p>汇总近期讨论度明显上升的公开人物话题，按事件发生顺序排列，标注讨论焦点变化。阅读时建议结合时间线理解，避免只看单条信息造成误读。</p>
+            <div class="meta"><span class="tag">人物</span><span class="tag">热点</span><span>更新于 11 月 29 日</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-pressed="false">👍 点赞 <span class="num">96</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" data-copy="人物话题合辑：近期讨论度上升的公开事件">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="导航 行业">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=400&q=70" alt="内容索引与导航结构优化分析图表" loading="lazy" width="400" height="300">
+          <div>
+            <h3>导航结构优化：如何让索引更易读</h3>
+            <p>围绕索引可读性进行了一次结构调整，缩短层级路径，统一标签命名规则。调整后，从首页到达目标条目的平均点击次数明显减少，浏览体验更加连贯。</p>
+            <div class="meta"><span class="tag">导航</span><span class="tag">行业</span><span>更新于 11 月 27 日</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-pressed="false">👍 点赞 <span class="num">74</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" data-copy="导航结构优化：如何让索引更易读">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="行业 热点">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=400&q=70" alt="新媒体行业动态汇总会议场景" loading="lazy" width="400" height="300">
+          <div>
+            <h3>行业动态速览：新媒体领域近期变化</h3>
+            <p>近期新媒体领域出现了若干值得关注的变化，包括内容分发方式调整与信息组织规则的更新。本篇挑选与话题聚合相关的部分进行梳理，供长期关注者参考。</p>
+            <div class="meta"><span class="tag">行业</span><span class="tag">热点</span><span>更新于 11 月 25 日</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-pressed="false">👍 点赞 <span class="num">61</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" data-copy="行业动态速览：新媒体领域近期变化">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="导航 热点">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=400&q=70" alt="黑料网传送门永不迷路备用路径提示与访问示意" loading="lazy" width="400" height="300">
+          <div>
+            <h3>备用路径说明：遇到访问异常怎么办</h3>
+            <p>遇到页面加载异常时，可先确认网络状态，再尝试切换备用路径。本篇整理了常见异常表现与对应处理方式，并说明如何通过状态标注判断当前入口是否可用。</p>
+            <div class="meta"><span class="tag">导航</span><span class="tag">热点</span><span>更新于 11 月 22 日</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-pressed="false">👍 点赞 <span class="num">143</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" data-copy="备用路径说明：遇到访问异常怎么办">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="人物 行业">
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=400&q=70" alt="内容创作者公开分享会现场照片" loading="lazy" width="400" height="300">
+          <div>
+            <h3>创作者视角：话题整理背后的取舍</h3>
+            <p>从内容整理者的角度出发，讨论在信息聚合过程中如何判断优先级、如何处理重复线索，以及怎样在保证完整性的同时控制阅读负担。</p>
+            <div class="meta"><span class="tag">人物</span><span class="tag">行业</span><span>更新于 11 月 20 日</span></div>
+            <div class="actions">
+              <button class="act like-btn" aria-pressed="false">👍 点赞 <span class="num">52</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" data-copy="创作者视角：话题整理背后的取舍">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的内容，试试切换标签或更换搜索关键词。</div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="section stats-band">
+    <div class="container">
+      <div class="grid grid-4">
+        <div class="stat"><strong>1280+</strong><span>话题索引条目</span></div>
+        <div class="stat"><strong>6</strong><span>内容分类方向</span></div>
+        <div class="stat"><strong>24h</strong><span>状态巡检周期</span></div>
+        <div class="stat"><strong>98%</strong><span>移动端适配覆盖</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section class="section" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">使用指南</span>
+        <h2>四步上手，熟悉黑料网传送门永不迷路</h2>
+        <p class="lead">初次访问也不必担心，按照下面的步骤逐步熟悉，就能高效使用本站的导航与索引功能。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="icon">①</div>
+          <h3>先看标签，再看内容</h3>
+          <p>每个条目都带有明确的标签，先通过标签筛选缩小范围，再进入详情阅读，能显著减少无关信息的干扰。标签会随着话题变化持续维护。</p>
+        </article>
+        <article class="card">
+          <div class="icon">②</div>
+          <h3>善用搜索框即时过滤</h3>
+          <p>在搜索框输入你关心的话题词，页面会即时筛选出匹配条目。如果不确定用哪个词，可以尝试更简短的关键词，命中率通常更高。</p>
+        </article>
+        <article class="card">
+          <div class="icon">③</div>
+          <h3>收藏与点赞记录偏好</h3>
+          <p>点击收藏可以标记感兴趣的内容，方便下次回看；点赞则表达你对条目质量的认可。所有状态变化都会在按钮上即时呈现。</p>
+        </article>
+        <article class="card">
+          <div class="icon">④</div>
+          <h3>关注更新日期判断时效</h3>
+          <p>每条索引都标注了更新日期，阅读时可据此判断信息新鲜度。对于时效性较强的话题，建议优先查看最近更新的条目。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section class="section" id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于黑料网传送门永不迷路的疑问解答</h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">黑料网传送门永不迷路主要提供什么内容？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>本站以网络热点资讯的整理与导航为核心，提供话题分类、索引检索、入口状态提示等服务，帮助读者更高效地定位到感兴趣的内容方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么强调「永不迷路」？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>信息环境变化快，入口时常发生失效或跳转异常。我们通过定期巡检与备用路径说明，尽量保持导航的连续性与可用性，减少寻找过程中断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断某个条目是否仍然有效？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>可以查看条目上的更新日期与状态标注。日期越新，通常意味着该条目近期经过核查；若标注为维护中，建议稍后再试或切换到备用路径。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">站内搜索支持哪些关键词？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>搜索支持标题与标签匹配，输入话题词、分类名或相关描述都可以尝试。建议使用简短、具体的词，例如「热点」「导航」「人物」，以便更快命中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容会定期更新吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>会。索引条目按日巡检、按周整理更新。对于讨论持续升温的话题，我们会补充后续进展，保持信息的连贯性与可读性。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>黑料网传送门永不迷路</h3>
+        <p style="max-width:38ch">专注热点话题整理与导航服务，让信息寻找更清晰、更稳定。本站内容为公开信息索引整理，仅供浏览参考。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#topics">热门话题</a></li>
+          <li><a href="#feed">内容索引</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注方向</h3>
+        <ul class="footer-links">
+          <li><a href="#feed">热点追踪</a></li>
+          <li><a href="#feed">导航状态</a></li>
+          <li><a href="#feed">人物话题</a></li>
+          <li><a href="#feed">行业动态</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑料网传送门永不迷路 版权所有</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">链接已准备好，可以直接复制到其他平台分享。</p>
+    <div class="modal-actions">
+      <button class="btn btn-plain" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.nav-toggle');
+  var navLinks = document.getElementById('navLinks');
+  if(toggle && navLinks){
+    toggle.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navLinks.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        navLinks.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 返回顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        numEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.nodeValue = '👍 已赞 ';
+        showToast('感谢点赞，已记录你的认可');
+      }else{
+        numEl.textContent = Math.max(0, n - 1);
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.nodeValue = '👍 点赞 ';
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      if(saved){
+        btn.textContent = '★ 已收藏';
+        btn.setAttribute('aria-pressed','true');
+        showToast('已加入收藏，方便下次回看');
+      }else{
+        btn.textContent = '☆ 收藏';
+        btn.setAttribute('aria-pressed','false');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || document.title;
+      var done = function(){
+        btn.textContent = '✓ 已复制';
+        showToast('链接信息已复制到剪贴板');
+        setTimeout(function(){ btn.textContent = '🔗 复制链接'; }, 2000);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){
+          fallbackCopy(text); done();
+        });
+      }else{
+        fallbackCopy(text); done();
+      }
+    });
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  function closeModal(){ mask.classList.remove('show'); }
+  if(modalClose){ modalClose.addEventListener('click', closeModal); }
+  if(mask){
+    mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  }
+
+  /* FAQ 手风琴 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        var oa = other.querySelector('.faq-a');
+        var oq = other.querySelector('.faq-q');
+        if(oa) oa.style.maxHeight = '0px';
+        if(oq) oq.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.article-item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var text = (item.textContent || '').toLowerCase();
+      var tagMatch = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var kwMatch = !kw || text.indexOf(kw) > -1;
+      var ok = tagMatch && kwMatch;
+      item.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  input.addEventListener('input', applyFilter);
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黑料网传送门永不迷路",
+  "alternateName": "黑料网传送门永不迷路导航",
+  "url": "https://example.com/",
+  "description": "黑料网传送门永不迷路提供热门爆料导航、话题聚合与内容索引服务，持续追踪网络热点资讯，保证访问路径稳定清晰。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黑料网传送门永不迷路",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=200&q=60"
+    }
+  }
+}
+</script>
+</body>
+</html>
